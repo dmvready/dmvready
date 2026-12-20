@@ -1,0 +1,37 @@
+### DMV Ready
+
+DMV Ready is a permit test practice app for learner drivers, covering all 50 states and the District of Columbia. 4,000 questions written from each state's official driver handbook, with an explanation of the rule behind every answer. Works fully offline, no ads, with a real free tier on iPhone, iPad and Android.
+
+Homepage: https://dmv-ready.org/
+
+### Elsewhere
+
+- https://gravatar.com/dmvready
+- https://dmvreadyguides.wordpress.com/2026/11/24/how-many-questions-can-you-miss-on-the-permit-test-what-the-state-data-shows/
+- https://medium.com/dmv-ready/whats-on-the-dmv-permit-test-in-2026-2027-a8721a0de2bf
+- https://www.tumblr.com/dmv-ready
+- https://dmvready.github.io/
+- https://issuu.com/dmvready
+- https://www.crunchbase.com/organization/dmv-ready
+- https://www.wikidata.org/wiki/Q141630224
+- https://about.me/dmvready
+- https://figshare.com/articles/dataset/Permit_test_question_count_pass_mark_and_allowed_misses_for_each_US_state_and_DC/35118331
+- https://www.indiehackers.com/product/dmv-ready
+- https://dmvreadypermitnotes.blogspot.com/2026/11/four-kinds-of-permit-test-which-pass.html
+- https://contact943782.wixsite.com/dmv-ready-permit-gui/post/permit-test-pass-marks-by-state-the-70-states-the-80-majority-and-the-strict-five
+- https://dmv-ready-pass-rates.netlify.app/
+- https://dmv-ready-permit-test-math.webflow.io/
+- https://dmv-ready-permit-regions.carrd.co/
+- https://dmvready.neocities.org/
+- https://telegra.ph/Permit-test-pass-odds-by-state-for-a-learner-who-knows-85-of-the-material-11-27
+- https://huggingface.co/datasets/dmv-ready/permit-test-pass-odds-by-state
+- https://dmv-ready-permit-study-plan.pages.dev/
+- https://dmv-ready.gitbook.io/dmv-ready-docs/
+- https://slow-vehicles-rural-roads.onrender.com/
+- https://slides.com/dmvready/road-signs-learner-drivers-mix-up-on-the-permit-test
+- https://dmv-ready.framer.website/
+- https://rumble.com/v7jdcwg-hydroplaning-at-65-mph-what-do-you-do.html
+- https://dmvs-newsletter.beehiiv.com/p/five-yellow-signs-on-a-two-lane-road-in-the-order-a-learner-meets-them
+- https://dmvready.hashnode.dev/how-forgiving-is-each-state-s-permit-test-a-binomial-miss-budget-model-in-python
+- https://dev.to/dmvready/generating-road-sign-quiz-questions-in-python-why-shape-alone-works-for-9-signs-and-fails-for-2c0c
+- https://velog.io/@dmvready/A-Leitner-box-review-scheduler-in-Python-tested-on-a-permit-test-deck-v6dijjn0
