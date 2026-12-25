@@ -35,3 +35,5 @@ Homepage: https://dmv-ready.org/
 - https://dmvready.hashnode.dev/how-forgiving-is-each-state-s-permit-test-a-binomial-miss-budget-model-in-python
 - https://dev.to/dmvready/generating-road-sign-quiz-questions-in-python-why-shape-alone-works-for-9-signs-and-fails-for-2c0c
 - https://velog.io/@dmvready/A-Leitner-box-review-scheduler-in-Python-tested-on-a-permit-test-deck-v6dijjn0
+- https://dmv-ready-pages-f1e908.gitlab.io
+- https://gist.github.com/dmvready/f2b3a8c3c19f9f3cda53ae9beabf0fbe
