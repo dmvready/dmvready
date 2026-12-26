@@ -38,3 +38,4 @@ Homepage: https://dmv-ready.org/
 - https://dmv-ready-pages-f1e908.gitlab.io
 - https://gist.github.com/dmvready/f2b3a8c3c19f9f3cda53ae9beabf0fbe
 - Help center: https://dmv-ready.mintlify.site/
+- Miss budget calculator: https://permit-miss-budget.lovable.app/
