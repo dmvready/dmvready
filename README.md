@@ -39,3 +39,4 @@ Homepage: https://dmv-ready.org/
 - https://gist.github.com/dmvready/f2b3a8c3c19f9f3cda53ae9beabf0fbe
 - Help center: https://dmv-ready.mintlify.site/
 - Miss budget calculator: https://permit-miss-budget.lovable.app/
+- Following distance in feet calculator: https://dmv-ready-following-distance-in-feet.static.hf.space/index.html
