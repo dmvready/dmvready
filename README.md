@@ -42,3 +42,4 @@ Homepage: https://dmv-ready.org/
 - Following distance in feet calculator: https://dmv-ready-following-distance-in-feet.static.hf.space/index.html
 - Stopping distance table: https://dmvready.pythonanywhere.com/
 - Railroad crossing guide: https://dmvready-guides.tilda.ws/
+- Permit study notes: https://dmvready.simdif.com/
