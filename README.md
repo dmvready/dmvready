@@ -45,3 +45,5 @@ Homepage: https://dmv-ready.org/
 - Permit study notes: https://dmvready.simdif.com/
 - Right of way at intersections, study notes: https://6b34689628e19.site123.me/
 - What Class C means on a driver license: https://dmvready.mataroa.blog/blog/what-class-c-actually-means-on-a-driver-license/
+- Practice test page: https://dmv-ready-practice.tiiny.site/
+- Profile links: https://hoo.be/dmvready
